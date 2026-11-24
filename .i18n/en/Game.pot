@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21\n"
+"POT-Creation-Date: 2026-11-24\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -3767,6 +3767,11 @@ msgstr ""
 #. §0: `2 + 2 = 4`
 #: Game/Levels/Tutorial/L02rw.lean:180
 msgid "You now know enough tactics to prove §0! Let's begin the journey."
+msgstr ""
+
+#. §0: `induction`
+#: Game/Levels/Multiplication/L02zero_mul.lean:28
+msgid "You should start using §0"
 msgstr ""
 
 #. §0: `cases «{e}» with a`
